@@ -1,6 +1,6 @@
 cask "lazytyper" do
-  version "1.9.3"
-  sha256 "6f15d4af4d64ade75244980c79b2a335c87c8cba6aec4f8bd8bc41d040d3c8b3"
+  version "1.9.4"
+  sha256 "3fec921a37486b47d42b5c77ab11b23b67c58c9e7f5287953e2020b85d69c1a8"
 
   url "https://github.com/oldcai/LazyTyper-releases/releases/download/v#{version}/LazyTyper_#{version}_universal.dmg",
       verified: "github.com/oldcai/LazyTyper-releases/"
